@@ -12,8 +12,6 @@ GitHub Pages should publish the `main` branch from the repository root. `.nojeky
 
 ## Future article backlink
 
-The CALASTAR logo has been removed. A link labeled **About this map on Substack** is configured but hidden until the article exists. In `index.html`, find the small JSON script with `id="publication-config"` and replace `"articleUrl": null` with the article's final HTTPS URL. Do not alter the research payload.
-
 The editable local project has separate `source/`, `inputs/`, `config.json` and `build.py` files. Set `articleUrl` in that config and run `python3 build.py` to regenerate the published entry page. Original research and the complete earlier archive remain in the owner's local project; only the browser application and its attribution are published here.
 
 ## Attribution
